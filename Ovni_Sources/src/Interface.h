@@ -1675,8 +1675,8 @@ private :
     void Simplification_Facettes(unsigned int);
     void TraiterMatricePosition(unsigned int);
 
-    void fghCircleTable_local(double **,double **,const int );
-    void glutSolidSphere_local(GLdouble , GLint , GLint );
+//    void fghCircleTable_local(double **,double **,const int );
+//    void glutSolidSphere_local(GLdouble , GLint , GLint );    // N'est plus utile car la fonction standard qui plantait en wxWidgets 3.0 est redevenue OK
 
     void AfficherSource();
 

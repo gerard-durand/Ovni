@@ -760,7 +760,7 @@ OvniFrame::OvniFrame(wxWindow* parent,wxWindowID id) {
     Init_OpenGL();
     int argc=1;
     char *argv=(char*)"Ovni";
-    glutInit(&argc,&argv);  // On pourrait récupérer les véritables arguments via wxGetApp().argc et wxGetApp.argv[*], mais peu d'intérêt ici pour glutInit, de + ce sont des wxString
+    glutInit(&argc,&argv);  // On pourrait récupérer les véritables arguments via wxGetApp().argc et wxGetApp.argv[*], mais peu d'intérêt ici pour glutInit, de + ce sont des wxString. Voir par exemple un test dans C:\Users\Gerard\Documents\Programmation\CodeBlocks\WxGlCanvas sur ce Dell_G15
 //    glutSetOption(GLUT_MULTISAMPLE,4);    // à faire avant tracé de fenêtre Glut, mais fait aussi dans wxGLCanvas
 //    glutInitDisplayMode( GLUT_RGBA | GLUT_DOUBLE | GLUT_DEPTH | GLUT_MULTISAMPLE);   // Ajout 02/2020 pour test : serait déjà fait dans wxGLCanvas ?
     Init_Boutons();

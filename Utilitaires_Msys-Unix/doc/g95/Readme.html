@@ -1,0 +1,293 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+  <meta content="text/html; charset=iso-8859-1" http-equiv="content-type">
+  <title>Readme for g95 on Windows</title>
+</head>
+
+
+<body>
+<br style="FONT-FAMILY: monospace">
+
+
+<h1 style="FONT-FAMILY: monospace">The g95-MinGW.exe G95 Installer</h1>
+
+<div style="MARGIN-LEFT: 40px">
+<a href="#About"><span style="FONT-FAMILY: monospace">About
+MinGW</span></a><br style="FONT-FAMILY: monospace">
+<a href="#Requirements"><span
+ style="FONT-FAMILY: monospace">Requirements</span></a><br
+ style="FONT-FAMILY: monospace">
+<a href="#INSTALLING_THE_MINGW_G95_FORTRAN"><span
+ style="FONT-FAMILY: monospace">Installing the MinGW G95 Fortran
+Compiler</span></a><br style="FONT-FAMILY: monospace">
+<a href="#INSTALLING_ON_WINDOWS_9598ME"><span
+ style="FONT-FAMILY: monospace">Installing on Windows 95/98/ME</span></a><br
+ style="FONT-FAMILY: monospace">
+<a href="#INSTALLING_ON_WINDOWS_NT2000XP"><span
+ style="FONT-FAMILY: monospace">Installing on Windows
+NT/2000/XP</span></a>
+</div>
+
+<div style="MARGIN-LEFT: 40px"><a 
+href="http://#vista"><font face="Courier New">Installing on indows 
+Vista</font><br style="FONT-FAMILY: monospace"><span
+ style="FONT-FAMILY: monospace"></span><span
+ style="FONT-FAMILY: monospace">The GNU G95 Fortran Compiler</span></a><br
+ style="FONT-FAMILY: monospace">
+<a href="#Support"><span
+ style="FONT-FAMILY: monospace">Support</span></a><br
+ style="FONT-FAMILY: monospace">
+<a href="#Documentation"><span
+ style="FONT-FAMILY: monospace">Documentation</span></a><br
+ style="FONT-FAMILY: monospace">
+<a href="#AUTHOR"><span style="FONT-FAMILY: monospace">Author</span></a><br>
+</div>
+<br>
+<br>
+<span style="FONT-FAMILY: monospace">G95-MinGW.exe is a self-extracting
+installer for the free GNU g95 Fortran compiler. It works on Windows Vista,&nbsp;XP,
+2000, ME, 95 and 98. </span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">The g95-MinGW.exe installer allows the
+user to specify any install directory for g95. However, if MinGW is already&nbsp;
+installed on your system, it is best to install g95 in the root MinGW
+directory. The mingw site suggests two possible ways to install MinGW, either
+(a) install MinGW into a directory by itself, such as c:/mingw, and modify
+your /etc/fstab file to point the MSYS /mingw directory to it, or (b) install
+Msys first and install the MinGW packages in the &lt;msys_prefix&gt;/mingw
+directory, for example in c:\msys\1.0\mingw.<br>
+<br>
+If your installation is the option (a) type, install g95 in c:\mingw, and add
+the c:\MinGW\bin directory in your path. The LIBRARY_PATH environment
+variable should be set to c:\MinGW\lib. If your installation is option (b)
+install g95 into the c:\msys\1.0\mingw directory and add this directory your
+path.</span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">On systems without MinGW, g95 can be
+installed along with an additional set of programs and libraries from the
+MinGW distribution that are needed to run g95. All these programs and
+libraries are included in the self-extracting installer as compressed files.
+They will be installed for you if you respond by clicking the "Ok" button
+when the installer asks: "Install MinGW Utilities and libs?" </span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">Responding with "Ok" is recommended
+even when installing g95 into a MinGW directory structure, as doing so will
+ensure you have fairly recently updated versions of these files. The PATH and
+the LIBRARY_PATH environment variables should be properly set up to find the
+g95 bin and lib directories.</span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">The g95 installer contains all the
+libraries and programs needed to successfully use the g95 compiler, and
+produce executables for Windows systems. These include MinGW compliant
+versions of the GNU linker, ld.exe, and assembler, as.exe (both of these are
+part of the MinGW binutils package), as well as numerous libraries essential
+for g95. </span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+
+<h2 style="FONT-FAMILY: monospace"><a name="About"></a>About MinGW</h2>
+<span style="FONT-FAMILY: monospace">MinGW ("Minimalistic GNU for Windows")
+provides an environment for compiling and linking code based on the GNU GCC
+and binutils projects, which will work on Win32 platforms. Further
+information, and the complete distribution of MinGW is available
+from:</span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">&nbsp; </span><a
+ style
+="FONT-FAMILY: monospace" href="http://www.mingw.org/download.shtml">http://www.mingw.org/download.shtml</a><span
+ style="FONT-FAMILY: monospace">.</span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+
+<h2 style="FONT-FAMILY: monospace"><a
+ name="Requirements"></a>Requirements</h2>
+<ul style="FONT-FAMILY: monospace">
+  <li>About 15 MB free space on your hard drive</li>
+</ul>
+<br style="FONT-FAMILY: monospace">
+
+
+<h2 style="FONT-FAMILY: monospace"><a
+ name="INSTALLING_THE_MINGW_G95_FORTRAN"></a>INSTALLING THE MINGW G95 FORTRAN
+COMPILER</h2>
+<span style="FONT-FAMILY: monospace">The g95-MinGW.exe g95 installer
+extracts the files needed for g95 to run on supported Windows systems with or
+without MinGW already installed. Where MinGW is not installed a minimal set
+of support files from the MinGW distribution and the MinGW binutils package
+is required. These can also be installed if installing into MinGW. Doing
+this, especially if doing a first time g95 install, will ensure that all the
+files that g95 needs to run are available immediately. To do this, when the
+installer pops up a message box asking: "Install MinGW Utilities and libs?",
+respond by clicking "Ok".</span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">The PATH environment variable may then
+be set to include the path to MinGW and the g95 executable.</span><br
+ style="FONT-FAMILY: monospace">
+
+<ul>
+  <li><span style="FONT-FAMILY: monospace">Avoid directory names containing
+    spaces, e.g. "c:\Program Files\.." </span>
+  <li><span style="FONT-FAMILY: monospace">Avoid duplicate entries in your
+    PATH.</span> 
+  <li><span style="FONT-FAMILY: monospace">Set the LIBRARY_PATH environment
+    variable to the location of your MinGW\lib directory.</span> 
+  <li><span style="FONT-FAMILY: monospace">G95 uses the environment variable
+    TMP for saving temporary files. TMP should be set to point to a directory
+    on your system.&nbsp;</span><br>
+  </li>
+</ul>
+
+<h2 style="FONT-FAMILY: monospace"><br>
+</h2>
+
+<h2 style="FONT-FAMILY: monospace"><a
+ name="INSTALLING_ON_WINDOWS_9598ME"></a>INSTALLING ON WINDOWS 95/98/ME</h2>
+<span style="FONT-FAMILY: monospace">In Windows 95/98/ME the PATH is usually
+set in the autoexec.bat file, which is stored in the root directory of your
+hard disk; i.e. c:\. Edit this file and add the following lines:</span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+<pre><span style="FONT-FAMILY: monospace">&nbsp; PATH=&lt;MinGW_bin_path&gt;;&lt;g95_install_path&gt;;%PATH%</span></pre>
+<pre><span style="FONT-FAMILY: monospace">&nbsp; SET LIBRARY_PATH=&lt;MinGW_library_path&gt;</span></pre>
+<span style="FONT-FAMILY: monospace">&nbsp; </span><br
+ style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">where &lt;MinGW_bin_path&gt; is the
+full path to the bin directory of your MinGW installation, and
+&lt;g95_install_path&gt; is the path to the directory containing g95.exe, and
+&lt;MinGW_library_path&gt; is the full path to the MinGW\lib
+directory.</span><br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</span><br
+ style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">You can do this by opening this file in
+Notepad or any other editor, adding the above line at the end, and then
+saving the changes. You must reboot for the changes to take effect.</span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+
+<h2 style="FONT-FAMILY: monospace"><a
+ name="INSTALLING_ON_WINDOWS_NT2000XP"></a>INSTALLING ON WINDOWS
+NT/2000/XP</h2>
+<span style="FONT-FAMILY: monospace">In Windows NT/2000/XP the PATH variable
+can be set by going to the Control Panel, selecting System, and then locating
+the environment (or advanced, environment) section.</span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">Add a new variable named LIBRARY_PATH
+and set its value to &lt;MinGW_library_path&gt;, i.e., the full path to the
+MinGW\lib directory.</span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">Similarly add a new variable named PATH
+(or edit it if already present) and set its value to:</span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+<pre><span style="FONT-FAMILY: monospace">&nbsp;&nbsp; &lt;MinGW_install_path&gt;;&lt;g95_install_path&gt;;%PATH%</span></pre>
+<span style="FONT-FAMILY: monospace">&nbsp;&nbsp; 
+&nbsp;</span><br
+ style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">Alternatively, place the following line
+in a batch file, and run it before invoking g95.</span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+<pre><span style="FONT-FAMILY: monospace">&nbsp;&nbsp; PATH=&lt;MinGW_install_path&gt;;&lt;g95_install_path&gt;;%PATH%</span></pre>
+<pre><span style="FONT-FAMILY: monospace">&nbsp;&nbsp; SET LIBRARY_PATH = &lt;MinGW_library_path&gt;</span></pre>
+<p>
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">Replace &lt;MinGW_install_path&gt; with
+the full path to the bin directory of your MinGW installation, and
+&lt;g95_install_path&gt; with the path to the directory containing g95.exe,
+</span><span style="FONT-FAMILY: monospace">and &lt;MinGW_library_path&gt;
+with the full path to the MinGW\lib directory.</span></p>
+<p><span style="FONT-FAMILY: monospace"><a 
+name=vista></a> 
+       </span>&nbsp;</p>
+<h2><span style="FONT-FAMILY: monospace"> 
+    INSTALLING ON WINDOWS VISTA</span></h2>
+<p><span style="FONT-FAMILY: monospace">For Windows VISTA, 
+in addition to the procedures
+outlined above for Windows XP, add the directory:</span></p>
+<p><span style="FONT-FAMILY: monospace"> 
+       &lt;g95_install_path&gt;\lib\gcc-lib\i686-pc-mingw32\4.x.x</span></p>
+<p><span style="FONT-FAMILY: monospace">to both the PATH 
+and LIBRARY_PATH environment variables, where &lt;g95_install_path&gt; is the 
+directory where g95 is installed. Change "4.x.x" to the
+appropriate directory for the g95 version you installed.</span><br
+ style="FONT-FAMILY: monospace"></p>
+
+<h2 style="FONT-FAMILY: monospace"><a
+ name="The_GNU_G95_Fortran_Compiler"></a>The GNU G95 Fortran Compiler</h2>
+<span style="FONT-FAMILY: monospace">The g95 website URL is: </span><a
+ style
+="FONT-FAMILY: monospace" href="http://www.g95.org">http://www.g95.org</a><span
+ style="FONT-FAMILY: monospace">. </span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">For license details see the file
+COPYING.txt included in this package.</span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">The source code for g95 is available
+at: <a
+ href="http://www.g95.org/g95_source.tgz">http://ftp.g95.org/g95_source.tgz</a></span><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">Bug reports should be sent to Andy
+Vaught: </span><a style="FONT-FAMILY: monospace"
+ href="mailto://andyv@firstinter.net" >andyv@firstinter.net</a><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+
+<h2 style="FONT-FAMILY: monospace"><a name="Support"></a>Support</h2>
+<span style="FONT-FAMILY: monospace">For user support try posting a message
+on the g95 message board at: </span><a style="FONT-FAMILY: monospace"
+ href="http://groups-beta.google.com/group/gg95">http://groups-beta.google.com/group/gg95</a><br
+ style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">Please include appropriate details such
+as:</span><br style="FONT-FAMILY: monospace">
+<br style="FONT-FAMILY: monospace">
+
+<ul style="FONT-FAMILY: monospace">
+  <li>&nbsp; the platform and OS you are using 
+  <li>&nbsp; the build of g95 (use 'g95 -v' and post the 
+  output) 
+  <li>&nbsp; any compiler options used &nbsp; 
+  <li>&nbsp; the error message 
+  <li>&nbsp; example code snippet that caused the error 
+  <li>&nbsp; specify the version of MinGW used 
+  <li>&nbsp; whether you have another g95 version installed<br>
+  <li>&nbsp; output from the command "echo $PATH" in a Msys 
+  shell 
+  <li>&nbsp; any other pertinent information</li>
+</ul>
+<span style="FONT-FAMILY: monospace">&nbsp; </span><br
+ style="FONT-FAMILY: monospace">
+
+
+<h2 style="FONT-FAMILY: monospace"><a
+ name="Documentation"></a>Documentation</h2>
+<span style="FONT-FAMILY: monospace">A manual for using the G95 compiler is
+provided in the doc directory. This can be viewed using the free </span><a
+ style
+="FONT-FAMILY: monospace" href="http://www.adobe.com/products/acrobat/readstep2.html">Acrobat
+Reader</a><span style="FONT-FAMILY: monospace">or in a word processor that
+supports pdf.</span><br style="FONT-FAMILY: monospace">
+<span style="FONT-FAMILY: monospace">&nbsp; </span><br
+ style="FONT-FAMILY: monospace">
+
+
+<h2 style="FONT-FAMILY: monospace"><a name="AUTHOR"></a>AUTHOR</h2>
+<span style="FONT-FAMILY: monospace">The script for building the
+g95-MinGW.exe installer was written by Doug Cox, </span><a
+ style
+="FONT-FAMILY: monospace" href="mailto://tcc@sentex.net" >tcc@sentex.net</a><span
+ style="FONT-FAMILY: monospace">.<br>
+<br style="FONT-FAMILY: monospace">
+</span><br style="FONT-FAMILY: monospace">
+</body>
+</html>

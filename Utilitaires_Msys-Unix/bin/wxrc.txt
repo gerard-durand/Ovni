@@ -1,1 +1,2 @@
 ATTENTION : la version statique avec 3.2.4 marche bien dans extract.bat (extraction des chaînes dans le source de codeblocks) mais celle dynamique avec 3.3.0 ne créée pas correctement le fichier plugins_xrc2. A REVOIR
+Semble OK avec la version dynamique 3.3.4 et +. Peut-être lié au problème rencontré avec l'erreur GetWindowSubclass corrigé (ou plutôt contourné) dans wxWidgets 3.3.4 le 28/09/2026 
